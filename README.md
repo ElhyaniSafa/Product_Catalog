@@ -1,16 +1,49 @@
-# React + Vite
+# 🛍️ Product Catalog
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Application web développée avec **React** qui présente un catalogue de produits sous forme de cartes. Le projet met en pratique le découpage d’une interface en composants réutilisables.
 
-Currently, two official plugins are available:
+## ✨ Fonctionnalités
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- En-tête avec le nom de l’application et la navigation principale (Home, Products, About)
+- Affichage de chaque produit sous forme de carte (image, nom, description, prix)
+- Liste de produits générée à partir d’un tableau de données
+- Pied de page avec les informations complémentaires et les droits d’auteur
 
-## React Compiler
+## 🧩 Composants
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Composant | Description | Sprint | Points |
+|---|---|---|---|
+| `Header` | Affiche le nom de l’application et la navigation principale | Sprint 1 | 2 |
+| `ProductCard` | Affiche les informations d’un produit sous forme de carte | Sprint 1 | 3 |
+| `ProductList` | Affiche une liste de produits à partir d’un tableau de données | Sprint 2 | 5 |
+| `Footer` | Affiche les informations complémentaires et les droits d’auteur | Sprint 2 | 2 |
 
-## Expanding the ESLint configuration
+## 📅 Planification
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Sprint 1** (5 points) : `Header`, `ProductCard`
+- **Sprint 2** (7 points) : `ProductList`, `Footer`
+
+## 📸 Aperçu
+
+![En-tête de l’application](screenshots/header.png)
+
+![Liste des produits et pied de page](screenshots/products.png)
+
+## 🛠️ Technologies
+
+- React
+- JavaScript (JSX)
+- CSS
+
+## 🚀 Installation
+
+```bash
+git clone https://github.com/VOTRE-UTILISATEUR/VOTRE-REPO.git
+cd VOTRE-REPO
+npm install
+npm run dev
+```
+
+## 👩‍💻 Auteur
+
+**Safae**, filière Développement Digital (OFPPT)
