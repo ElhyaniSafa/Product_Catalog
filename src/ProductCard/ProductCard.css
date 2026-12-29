@@ -1,0 +1,11 @@
+.product-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  width: 220px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+}
