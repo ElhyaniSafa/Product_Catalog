@@ -1,0 +1,11 @@
+.product-list {
+  padding: 30px;
+  text-align: center;
+}
+
+.products-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
